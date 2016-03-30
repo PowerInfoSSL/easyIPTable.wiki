@@ -1,0 +1,16 @@
+Welcome to the easyIPTable wiki!
+
+
+
+______________________________________________________________________________________________________________________
+
+Easy IPTABLE is new Management interface for manage Linux Firewall(IPTable).
+
+by this script can Create a Black and White list for Black a multi IP Address or Multi Port per specifi Condition .
+for example just by input a '5' and '1' and '192.168.0.1' , the ip address 192.168.0.1 has been blocked .
+
+and easily we can build ip address list .
+
+this script has been developing .
+
+Enjoy it.
