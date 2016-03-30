@@ -1,6 +1,6 @@
 Welcome to the easyIPTable wiki!
 
-
+![ss](http://s6.picofile.com/file/8245224768/59.png)
 
 ______________________________________________________________________________________________________________________
 
@@ -14,3 +14,9 @@ and easily we can build ip address list .
 this script has been developing .
 
 Enjoy it.
+
+![Screen](http://s6.picofile.com/file/8245224768/59.png)
+
+![scr](http://s7.picofile.com/file/8245224850/36.png)
+
+![sccr](http://s7.picofile.com/file/8245224876/03.png)
