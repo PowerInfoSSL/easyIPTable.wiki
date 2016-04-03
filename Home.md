@@ -18,6 +18,8 @@ Enjoy it.
 
 Auto BlackList Building:
     When pressing 6 in master menu , you Enable Automatic Building Blacklist and this process Store Bad Address when coming to your Network , then you can block all the list to the Master program Menu.
+
+
 (sorry about my poor English Language:)  )
 ![easyIPTable Picture](http://s6.picofile.com/file/8245224768/59.png)
 
