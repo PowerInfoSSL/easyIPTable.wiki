@@ -17,6 +17,12 @@ Enjoy it.
 
 
 Auto BlackList Building:
+
+![Auto BlackList Building](http://s6.picofile.com/file/8245655850/a1.png)
+
+![Auto BlackList Building](http://s7.picofile.com/file/8245655884/a2.png)
+
+
     When pressing 6 in master menu , you Enable Automatic Building Blacklist and this process Store Bad Address when coming to your Network , then you can block all the list to the Master program Menu.
 
 
